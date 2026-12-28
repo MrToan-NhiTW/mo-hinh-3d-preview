@@ -3,7 +3,8 @@
 Kho lưu trữ tĩnh phục vụ chia sẻ và trao đổi lâu dài các mô hình 3D tương tác (mở trực tiếp trên iPhone Safari, Android Chrome và máy tính qua GitHub Pages).
 
 - **Trang chủ danh mục**: `https://mrtoan-nhitw.github.io/mo-hinh-3d-preview/`
-- **HT-001 · Bản mới nhất (`V0.2`, 19/12/2026)**: `https://mrtoan-nhitw.github.io/mo-hinh-3d-preview/ht-001/v0.2/`
+- **HT-001 · Bản mới nhất (`V0.3`, 28/12/2026 — ánh sáng & môi trường)**: `https://mrtoan-nhitw.github.io/mo-hinh-3d-preview/ht-001/v0.3/`
+- **HT-001 · Bản `V0.2` (19/12/2026)**: `https://mrtoan-nhitw.github.io/mo-hinh-3d-preview/ht-001/v0.2/`
 - **HT-001 · Bản gốc (`V0.1`, 17/12/2026)**: `https://mrtoan-nhitw.github.io/mo-hinh-3d-preview/ht-001/v0.1/`
 
 ## Cấu trúc thư mục
@@ -15,9 +16,10 @@ Kho lưu trữ tĩnh phục vụ chia sẻ và trao đổi lâu dài các mô h�
 ├── vendor/
 │   └── three-0.146.0/          # Tự lưu Three.js r146 + OrbitControls + RoomEnvironment + LICENSE (MIT)
 └── ht-001/
-    ├── index.html              # Chuyển hướng nhanh sang bản mới nhất (./v0.2/)
+    ├── index.html              # Chuyển hướng nhanh sang bản mới nhất (./v0.3/)
     ├── v0.1/index.html         # Bản gốc V0.1 (nguồn SHA-256: 17DF73F2...FC5C3)
-    └── v0.2/index.html         # Bản V0.2 ngày 19/12/2026 (nguồn SHA-256: 59BB4486...8B140)
+    ├── v0.2/index.html         # Bản V0.2 ngày 19/12/2026 (nguồn SHA-256: 59BB4486...8B140)
+    └── v0.3/index.html         # Bản V0.3 ngày 28/12/2026 (ánh sáng Sau mưa/Nắng ngày/Studio + bối cảnh nháp)
 ```
 
 ## Tự lưu thư viện (không phụ thuộc CDN bên ngoài)
